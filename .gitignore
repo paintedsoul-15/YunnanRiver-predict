@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.pytest_cache/
+.mypy_cache/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Training / evaluation outputs
+outputs/
+checkpoints/
+runs/
+logs/
+*.log
+*.tmp
+
+# Raw or private data should not be committed
+raw_data/
+processed_data/
+experiments/
+all_visualizations/
+analysis.7z
+data/*
+!data/README.md
+
+# Keep only the curated artificial examples
+examples/*.tmp

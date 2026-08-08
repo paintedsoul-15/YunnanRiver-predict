@@ -1,0 +1,10 @@
+{
+  "data_dir": "/path/to/private-data-bundle",
+  "checkpoint_dir": ".",
+  "dataset_type": "test",
+  "horizons": [36, 72, 144],
+  "batch_size": 64,
+  "num_workers": 0,
+  "device": "auto",
+  "output_dir": "outputs/eval_test"
+}

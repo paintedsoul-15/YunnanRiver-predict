@@ -1,0 +1,19 @@
+{
+  "data_dir": "/path/to/private-data-bundle",
+  "output_dir": "outputs/acst_gt_best_seed42",
+  "epochs": 50,
+  "batch_size": 64,
+  "num_workers": 0,
+  "seed": 42,
+  "lr": 0.0005,
+  "weight_decay": 0.0001,
+  "patience": 8,
+  "device": "auto",
+  "boundary_dim": 2,
+  "future_encoder_layers": 1,
+  "model_d_model": 128,
+  "model_n_heads": 4,
+  "model_e_layers": 2,
+  "hist_gate_film_alpha_init": 0.05,
+  "hist_gate_film_alpha_max": 1.0
+}
